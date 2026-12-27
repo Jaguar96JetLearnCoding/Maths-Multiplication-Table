@@ -1,0 +1,14 @@
+import tkinter
+import tkinter.ttk
+screen_main=tkinter.Tk()
+screen_main.geometry("600x600")
+screen_main.config(background="#B5B5B5")
+label1=tkinter.Label(screen_main,text="Mathematical Table")
+label2=tkinter.Label(screen_main,text="Number and Range")
+label3=tkinter.Label(screen_main,text="")
+choice=tkinter.ttk.ComboBox(screen_main)
+button_choice1=tkinter.Radiobutton(screen_main,text="10")
+button_choice2=tkinter.Radiobutton(screen_main,text="20")
+button_choice3=tkinter.Radiobutton(screen_main,text="30")
+button1=tkinter.Button(screen_main,text="Generate")
+screen_main.mainloop()
